@@ -3316,6 +3316,98 @@
     "provenance": "Existing channel artwork; resized and encoded for the website."
   },
   {
+    "asset": "episode-2026-11-05.webp",
+    "source": "production/episodes/2026-11-05--st-bertille-abbess/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "81b2f9bfa391e1e7a3322bc14d76d5c5723245b0ac25203b5393d23647b146c5",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "f8e601c47d330fe1a26888b91c2ed4e01a1c4ea121db277f3e29fd1d51a36bdc",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-05-small.webp",
+    "source": "production/episodes/2026-11-05--st-bertille-abbess/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "81b2f9bfa391e1e7a3322bc14d76d5c5723245b0ac25203b5393d23647b146c5",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "f5445a02e6e6568d2e24211f4d10a3604cc4d6be1fca7fc0ce0151c209880571",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-11-05.webp",
+    "source": "production/episodes/2026-11-05--st-bertille-abbess/02-images/approved/311d912e8a--w1.jpg",
+    "sha256": "311d912e8a51cb672dd46aeadb467c441157d87ad663293453df3d129f2eca53",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "cfda22156a2bd3dc93e5924f543c86e55f2b00132a8e8022b0a50551549f2a1a",
+    "provenance": {
+      "id": "311d912e8a51cb672dd46aeadb467c441157d87ad663293453df3d129f2eca53",
+      "file": "02-images/approved/311d912e8a--w1.jpg",
+      "sha256": "311d912e8a51cb672dd46aeadb467c441157d87ad663293453df3d129f2eca53",
+      "status": "approved",
+      "subject": {
+        "id": "st-bertille-abbess",
+        "name": "Saint Bertille, Abbess of Chelles",
+        "aliases": [
+          "Saint Bertilla of Chelles",
+          "Sainte Bertille abbesse de Chelles",
+          "Sancta Bertilla abbatissa",
+          "Saint Bertilla abbess",
+          "Sainte Bertille Jouarre"
+        ]
+      },
+      "source_url": "https://eglise.catholique.fr/approfondir-sa-foi/la-celebration-de-la-foi/les-grandes-fetes-chretiennes/toussaint/366759-se-preparer-a-la-toussaint-avec-les-saints-de-chelles/",
+      "notes": "Stained glass, Chelles; St Bertille is labelled on the right side of the window. Added by the agent; licence unknown",
+      "width": 545,
+      "height": 960,
+      "added_at": "2026-10-17T05:17:46.248391+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-10-19T01:42:55.037329+00:00",
+        "label": "7",
+        "sheet": "a214c9b9ae",
+        "evidence": "chat 2026-10-19: Gate 1 picks for 1-8 Nov"
+      },
+      "provenance": {
+        "title": "Les saintes de l'abbaye de Chelles (window with St Bertille, St Bathilde and others)",
+        "original_url": "https://eglise.catholique.fr/wp-content/uploads/sites/2/2014/05/vitrail_saints_chelles.jpg"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.72,
+            "y": 0.52,
+            "w": 0.27,
+            "h": 0.28
+          },
+          {
+            "x": 0.33,
+            "y": 0.24,
+            "w": 0.36,
+            "h": 0.3
+          }
+        ],
+        "note": "St Bertille, labelled, with her crozier at the right of the Chelles window (not the crowned Bathilde at centre)",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-10-19T01:51:00.517175+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-11-05-small.webp",
+    "source": "production/episodes/2026-11-05--st-bertille-abbess/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "650f52a7b6f7e99e22ba264e8d71aacb418868e498c0f7618b88cccc0cd6ecaa",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "dc4e682e840470ea27a2737c42bfd6a1d9eeec81ad3db5d8db0fc782803f8747",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-11-05.webp",
+    "source": "production/episodes/2026-11-05--st-bertille-abbess/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "650f52a7b6f7e99e22ba264e8d71aacb418868e498c0f7618b88cccc0cd6ecaa",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "ca1ca58f8a6449cb4f7a60187ed7a7edb1bc686fdfb17309ab251a921d7f9c04",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
     "asset": "episode-2026-11-16.webp",
     "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/final/thumbnail_yt.png",
     "sha256": "83bb9fd5ae8df537280ed2d4add5c8116642819e9a2846387a5c7116bcec6262",
