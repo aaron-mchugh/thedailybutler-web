@@ -3508,6 +3508,106 @@
     "provenance": "Existing channel artwork; resized and encoded for the website."
   },
   {
+    "asset": "episode-2026-11-08.webp",
+    "source": "production/episodes/2026-11-08--the-feast-of-the-holy-relics/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "5e995ed28fbc52035002ce5c7b5edd994f44339a6a2df32dd48d5cce409a7127",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "24a225c2bc5ecc0a0f3754b9b59ac9d199b0f8b766a9b53eca8a4f2759c68def",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-08-small.webp",
+    "source": "production/episodes/2026-11-08--the-feast-of-the-holy-relics/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "5e995ed28fbc52035002ce5c7b5edd994f44339a6a2df32dd48d5cce409a7127",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "0d926c181b91d5dc4b7d28d7bcbbb4b4c53518b24b2e847cb2f4ae4d8de7f849",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-11-08.webp",
+    "source": "production/episodes/2026-11-08--the-feast-of-the-holy-relics/02-images/approved/9d1bc4614c--new-liturgical-movement-the-feast-of-the-holy-relics.jpg",
+    "sha256": "9d1bc4614c75618e275175c64a8c15c1e4326ec60655da2098860aa03f54c144",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "f8611e8265f99075fa1b165ba263ba78ba9c5623abeac6bf68c398c824b1164b",
+    "provenance": {
+      "id": "9d1bc4614c75618e275175c64a8c15c1e4326ec60655da2098860aa03f54c144",
+      "file": "02-images/approved/9d1bc4614c--new-liturgical-movement-the-feast-of-the-holy-relics.jpg",
+      "sha256": "9d1bc4614c75618e275175c64a8c15c1e4326ec60655da2098860aa03f54c144",
+      "status": "approved",
+      "subject": {
+        "id": "the-feast-of-the-holy-relics",
+        "name": "Feast of the Holy Relics, Veneration of Relics",
+        "aliases": [
+          "Veneration of relics painting",
+          "Translation of relics painting medieval",
+          "Saints relics procession painting",
+          "Reliquary shrine medieval saints",
+          "F\u00eate des saintes reliques",
+          "Translatio reliquiarum"
+        ]
+      },
+      "source_url": "https://www.newliturgicalmovement.org/2019/10/the-feast-of-holy-relics.html",
+      "notes": "discovered candidate: New Liturgical Movement: The Feast of the Holy Relics",
+      "width": 1600,
+      "height": 1124,
+      "added_at": "2026-10-17T05:12:46.195789+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-10-19T01:42:56.367083+00:00",
+        "label": "1",
+        "sheet": "77937da4f3",
+        "evidence": "chat 2026-10-19: Gate 1 picks for 1-8 Nov"
+      },
+      "provenance": {
+        "title": "New Liturgical Movement: The Feast of the Holy Relics",
+        "license_unverified": true,
+        "source_url": "https://www.newliturgicalmovement.org/2019/10/the-feast-of-holy-relics.html",
+        "file_page_url": "https://www.newliturgicalmovement.org/2019/10/the-feast-of-holy-relics.html",
+        "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjCoBbEBBQT0zHyTKNnkoKUGbnC9xY_ymh3ziKJtlid9j9HFuPSte-BUr-EIUEMKWRyjDSi6eW-ufvuGq4sbGUq5OauafnZ5efIHkJleDc7X4_33D-JDXzS9Q9HOD23YBrwK5-/s1600/Translation+of+St+Clement.jpg",
+        "download_url_final": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjCoBbEBBQT0zHyTKNnkoKUGbnC9xY_ymh3ziKJtlid9j9HFuPSte-BUr-EIUEMKWRyjDSi6eW-ufvuGq4sbGUq5OauafnZ5efIHkJleDc7X4_33D-JDXzS9Q9HOD23YBrwK5-/s1600/Translation+of+St+Clement.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "Feast of the Holy Relics, Veneration of Relics"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.18,
+            "y": 0.15,
+            "w": 0.52,
+            "h": 0.68
+          },
+          {
+            "x": 0.68,
+            "y": 0.15,
+            "w": 0.3,
+            "h": 0.55
+          }
+        ],
+        "note": "the relics carried in procession to the enthroned pope",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-10-19T01:52:08.097570+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-11-08-small.webp",
+    "source": "production/episodes/2026-11-08--the-feast-of-the-holy-relics/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "6ff3b65f5bcc61d441e3f22352193f9efe0a2b3f73c53f5890904468229a5e1d",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "d7164942be5b3dd809184a345cc5fd73dd40548a6572ed1a59a069aef7f31d84",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-11-08.webp",
+    "source": "production/episodes/2026-11-08--the-feast-of-the-holy-relics/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "6ff3b65f5bcc61d441e3f22352193f9efe0a2b3f73c53f5890904468229a5e1d",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "272d15225fd9ee9ffc41f69d5c8d969dd287a7aa0e9ccadb92c1b04a22c23b02",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
     "asset": "episode-2026-11-16.webp",
     "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/final/thumbnail_yt.png",
     "sha256": "83bb9fd5ae8df537280ed2d4add5c8116642819e9a2846387a5c7116bcec6262",
