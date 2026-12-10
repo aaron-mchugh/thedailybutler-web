@@ -3408,6 +3408,106 @@
     "provenance": "Existing channel artwork; resized and encoded for the website."
   },
   {
+    "asset": "episode-2026-11-06.webp",
+    "source": "production/episodes/2026-11-06--st-leonard/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "9b13bee85d3cefcbde7cd1f474a9a1c746dd8cbd6adad7b8afeb20ecd72f9eab",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "9109d618be89336626f75624f06b1e2ef9d75b24555b081b84128f5987f16bcc",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-06-small.webp",
+    "source": "production/episodes/2026-11-06--st-leonard/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "9b13bee85d3cefcbde7cd1f474a9a1c746dd8cbd6adad7b8afeb20ecd72f9eab",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "9ecffafe80b3a64cbd651a0a675806be88d9fd1cfe266f34762ba71d32b298ad",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-11-06.webp",
+    "source": "production/episodes/2026-11-06--st-leonard/02-images/approved/b55552201f--san-leonardo-de-noblac-anastpaul.jpg",
+    "sha256": "b55552201fc869ee3cedd07753dcd819c072a93d2ec39487ae6aeead01c25903",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "f254e24c6ec126fa8bc7ab427cd1194aa22bb97ce1b4c362a72a218878af2cd2",
+    "provenance": {
+      "id": "b55552201fc869ee3cedd07753dcd819c072a93d2ec39487ae6aeead01c25903",
+      "file": "02-images/approved/b55552201f--san-leonardo-de-noblac-anastpaul.jpg",
+      "sha256": "b55552201fc869ee3cedd07753dcd819c072a93d2ec39487ae6aeead01c25903",
+      "status": "approved",
+      "subject": {
+        "id": "st-leonard",
+        "name": "Saint Leonard of Noblac, Hermit",
+        "aliases": [
+          "Saint Leonard of Limoges chains",
+          "Saint L\u00e9onard de Noblat",
+          "Sanctus Leonardus",
+          "Heiliger Leonhard",
+          "San Leonardo di Noblac",
+          "Saint Leonard patron of prisoners"
+        ]
+      },
+      "source_url": "https://anastpaul.com/2017/11/06/saint-of-the-day-st-leonard-of-noblac-c496-559/san-leonardo-de-noblac/",
+      "notes": "discovered candidate: San Leonardo de Noblac \u2013 AnaStpaul",
+      "width": 577,
+      "height": 775,
+      "added_at": "2026-10-17T05:11:16.796249+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-10-19T01:42:55.321244+00:00",
+        "label": "3",
+        "sheet": "17af8053ca",
+        "evidence": "chat 2026-10-19: Gate 1 picks for 1-8 Nov"
+      },
+      "provenance": {
+        "title": "San Leonardo de Noblac \u2013 AnaStpaul",
+        "license_unverified": true,
+        "source_url": "https://anastpaul.com/2017/11/06/saint-of-the-day-st-leonard-of-noblac-c496-559/san-leonardo-de-noblac/",
+        "file_page_url": "https://anastpaul.com/2017/11/06/saint-of-the-day-st-leonard-of-noblac-c496-559/san-leonardo-de-noblac/",
+        "original_url": "https://anastpaul.com/wp-content/uploads/2017/11/san-leonardo-de-noblac.jpg",
+        "download_url_final": "https://anastpaul.com/wp-content/uploads/2017/11/san-leonardo-de-noblac.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "Saint Leonard of Noblac, Hermit"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.3,
+            "y": 0.12,
+            "w": 0.38,
+            "h": 0.38
+          },
+          {
+            "x": 0.0,
+            "y": 0.45,
+            "w": 0.3,
+            "h": 0.3
+          }
+        ],
+        "note": "St Leonard's face, halo and the chains in his hands",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-10-19T01:51:20.853258+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-11-06-small.webp",
+    "source": "production/episodes/2026-11-06--st-leonard/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "7c334a6b4ce7804877902a3c3659e93898c7f88563ca32d1a491f01b1f5a19f7",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "6aebfba28a08bf690d8caac02818173119465126bea8cc59a4b713f3eea6f280",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-11-06.webp",
+    "source": "production/episodes/2026-11-06--st-leonard/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "7c334a6b4ce7804877902a3c3659e93898c7f88563ca32d1a491f01b1f5a19f7",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "35deefd7fedf7c80b5f8fe7513c88247dd8d4fc5c51ec8a8997a7be5b6ded7d2",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
     "asset": "episode-2026-11-16.webp",
     "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/final/thumbnail_yt.png",
     "sha256": "83bb9fd5ae8df537280ed2d4add5c8116642819e9a2846387a5c7116bcec6262",
