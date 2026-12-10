@@ -3221,5 +3221,296 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "e7b8cf1152307df1d6e3916f9dc5e5ec0ec0ca2716f28dff9d52589e0ca8a718",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-04.webp",
+    "source": "production/episodes/2026-11-04--st-charles-borromeo/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "1d15064115523e22f27378445b50dd81e051d206b1ec168d784a9a0e0088c4c2",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "0bca0ff3acddaf21b577be50c50c337f21173e613bb3853dcdbf6b07efd22f3a",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-04-small.webp",
+    "source": "production/episodes/2026-11-04--st-charles-borromeo/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "1d15064115523e22f27378445b50dd81e051d206b1ec168d784a9a0e0088c4c2",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "7ef28e3a9e9bce3ca690ef3ae9d48734842bdbb278faa1574aa6c94acaee1d37",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-11-04.webp",
+    "source": "production/episodes/2026-11-04--st-charles-borromeo/02-images/approved/ee1e07edad--st-charles-borromeo-patron-saint-of-council-of-trent-counter.webp",
+    "sha256": "ee1e07edad86c50804b524ea0b05a9f525bfc75d6b6acfd61037599f59c8e6d4",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "1da8525487b57c2353e6ae9c5e2d1d666196b2b6a88c99f3a7368a7c44de7b43",
+    "provenance": {
+      "id": "ee1e07edad86c50804b524ea0b05a9f525bfc75d6b6acfd61037599f59c8e6d4",
+      "file": "02-images/approved/ee1e07edad--st-charles-borromeo-patron-saint-of-council-of-trent-counter.webp",
+      "sha256": "ee1e07edad86c50804b524ea0b05a9f525bfc75d6b6acfd61037599f59c8e6d4",
+      "status": "approved",
+      "subject": {
+        "id": "st-charles-borromeo",
+        "name": "Saint Charles Borromeo, Cardinal Archbishop of Milan",
+        "aliases": [
+          "San Carlo Borromeo",
+          "Sanctus Carolus Borromaeus",
+          "Saint Charles Borrom\u00e9e",
+          "San Carlo Borromeo plague Milan painting",
+          "Saint Charles Borromeo portrait"
+        ]
+      },
+      "source_url": "https://www.britannica.com/biography/Saint-Charles-Borromeo",
+      "notes": "discovered candidate: St. Charles Borromeo | Patron Saint Of, Council of Trent, Counter ...",
+      "width": 1113,
+      "height": 1600,
+      "added_at": "2026-10-17T05:10:13.733981+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-10-19T01:42:54.535413+00:00",
+        "label": "1",
+        "sheet": "4ef3088138",
+        "evidence": "chat 2026-10-19: Gate 1 picks for 1-8 Nov"
+      },
+      "provenance": {
+        "title": "St. Charles Borromeo | Patron Saint Of, Council of Trent, Counter ...",
+        "license_unverified": true,
+        "source_url": "https://www.britannica.com/biography/Saint-Charles-Borromeo",
+        "file_page_url": "https://www.britannica.com/biography/Saint-Charles-Borromeo",
+        "original_url": "https://cdn.britannica.com/43/122443-050-D6F3E648/St-Charles-Borromeo-sculpture-Dionigi-Bussola-Milan.jpg",
+        "download_url_final": "https://cdn.britannica.com/43/122443-050-D6F3E648/St-Charles-Borromeo-sculpture-Dionigi-Bussola-Milan.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "Saint Charles Borromeo, Cardinal Archbishop of Milan"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.3,
+            "y": 0.05,
+            "w": 0.45,
+            "h": 0.32
+          }
+        ],
+        "note": "statue of St Charles, face, halo and raised cross",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-10-19T01:50:43.390463+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-11-04-small.webp",
+    "source": "production/episodes/2026-11-04--st-charles-borromeo/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "a3eea371c3328944641c025498e4ab59fa8c31adaec0b38c6ff166f53e3f630a",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "8136c03a42c522f619f500ea09f88455b65596241ce69f31fc7abde3b9d1ce41",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-11-04.webp",
+    "source": "production/episodes/2026-11-04--st-charles-borromeo/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "a3eea371c3328944641c025498e4ab59fa8c31adaec0b38c6ff166f53e3f630a",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "b1d9f37e2b2f773affefdd63effd4047ccc961e18265c3c70ef18bba64be21a5",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-16.webp",
+    "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "83bb9fd5ae8df537280ed2d4add5c8116642819e9a2846387a5c7116bcec6262",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "777cb9ea97401122be3e7b39af28a465830aedf6610aa30c27bed3c24c6754c5",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-16-small.webp",
+    "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "83bb9fd5ae8df537280ed2d4add5c8116642819e9a2846387a5c7116bcec6262",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "6fb6cf2e5ba6d7f59ade292db7fa26a1b347024c4d47ab7bc310654cfeef06fb",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-11-16.webp",
+    "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/02-images/approved/e4b127cf86--saint-of-the-day-16-november-saint-edmund-rich-of-abingdon.jpg",
+    "sha256": "e4b127cf86e3f3dfaa7f3105e39254542bdf18611146a21bc0c93e83f6570ced",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "058466a7b661601cd582ad06537bab42d00c16ca42b525b2508489006e8c510f",
+    "provenance": {
+      "id": "e4b127cf86e3f3dfaa7f3105e39254542bdf18611146a21bc0c93e83f6570ced",
+      "file": "02-images/approved/e4b127cf86--saint-of-the-day-16-november-saint-edmund-rich-of-abingdon.jpg",
+      "sha256": "e4b127cf86e3f3dfaa7f3105e39254542bdf18611146a21bc0c93e83f6570ced",
+      "status": "approved",
+      "subject": {
+        "id": "st-edmund-of-canterbury",
+        "name": "Saint Edmund Rich of Abingdon, Archbishop of Canterbury",
+        "aliases": [
+          "Saint Edmund of Abingdon",
+          "Saint Edmund Rich",
+          "Saint Edmund of Canterbury archbishop",
+          "Sanctus Edmundus Cantuariensis",
+          "Saint Edme de Cantorb\u00e9ry",
+          "Saint Edmund of Abingdon stained glass"
+        ]
+      },
+      "source_url": "https://anastpaul.com/2019/11/16/saint-of-the-day-16-november-saint-edmund-rich-of-abingdon-1175-1240-archbishop-of-canterbury/",
+      "notes": "discovered candidate: Saint of the Day \u2013 16 November \u2013 Saint Edmund Rich of Abingdon ...",
+      "width": 906,
+      "height": 1200,
+      "added_at": "2026-10-17T05:25:42.060196+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-11-16T08:53:29.653570+00:00",
+        "label": "1",
+        "evidence": "Telegram DM 2026-11-16"
+      },
+      "provenance": {
+        "title": "Saint of the Day \u2013 16 November \u2013 Saint Edmund Rich of Abingdon ...",
+        "license_unverified": true,
+        "source_url": "https://anastpaul.com/2019/11/16/saint-of-the-day-16-november-saint-edmund-rich-of-abingdon-1175-1240-archbishop-of-canterbury/",
+        "file_page_url": "https://anastpaul.com/2019/11/16/saint-of-the-day-16-november-saint-edmund-rich-of-abingdon-1175-1240-archbishop-of-canterbury/",
+        "original_url": "https://anastpaul.com/wp-content/uploads/2019/11/st-edmund-rich-icon.jpg",
+        "download_url_final": "https://anastpaul.com/wp-content/uploads/2019/11/st-edmund-rich-icon.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "Saint Edmund Rich of Abingdon, Archbishop of Canterbury"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.7,
+            "y": 0.4,
+            "w": 0.15,
+            "h": 0.2
+          }
+        ],
+        "note": "Book, left hand",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-11-16T08:55:03.078774+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-11-16-small.webp",
+    "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "93d18a553c09f2bd49d035a063a44d7f741480aa279f31f2785a5b3c1c8e828f",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "28835d7b01e3ff49ba2108ff3d986cb835874bdd9e370dfdcf9f8d84a3bfe012",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-11-16.webp",
+    "source": "production/episodes/2026-11-16--st-edmund-of-canterbury/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "93d18a553c09f2bd49d035a063a44d7f741480aa279f31f2785a5b3c1c8e828f",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "30bc55b2618d8a9e87d080cf2e8cc5f2f082280786d18ff6eab509482370a1bf",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-17.webp",
+    "source": "production/episodes/2026-11-17--st-gregory-thaumaturgus/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "7a62d7431b2b4995d561a22e623f6df9e8c63749f1c2c10e32a5ad2fb017b910",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "471aa2dd77a01ec3bde3758f60fd6d08e9fd0fdc6c3c504f39fd3e1945f83740",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-11-17-small.webp",
+    "source": "production/episodes/2026-11-17--st-gregory-thaumaturgus/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "7a62d7431b2b4995d561a22e623f6df9e8c63749f1c2c10e32a5ad2fb017b910",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "b99f84fe3e6774de5cd0c620bf84fab35732c74bbac12c9521cb1c213c547b63",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-11-17.webp",
+    "source": "production/episodes/2026-11-17--st-gregory-thaumaturgus/02-images/approved/b127cb8291--a-catholic-life-st-gregory-the-wonder-work-thaumaturgus.jpg",
+    "sha256": "b127cb829190b1bdc2cdb7c9ce10350cdd58a0bcd9ed125eb3e93426cf567890",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "7f11393498713d24db27147adf8e51a81fd10ee11a0c4b1e171c6e411e507955",
+    "provenance": {
+      "id": "b127cb829190b1bdc2cdb7c9ce10350cdd58a0bcd9ed125eb3e93426cf567890",
+      "file": "02-images/approved/b127cb8291--a-catholic-life-st-gregory-the-wonder-work-thaumaturgus.jpg",
+      "sha256": "b127cb829190b1bdc2cdb7c9ce10350cdd58a0bcd9ed125eb3e93426cf567890",
+      "status": "approved",
+      "subject": {
+        "id": "st-gregory-thaumaturgus",
+        "name": "Saint Gregory Thaumaturgus, Bishop of Neocaesarea",
+        "aliases": [
+          "Saint Gregory the Wonderworker",
+          "Gregory Thaumaturgus icon",
+          "Sanctus Gregorius Thaumaturgus",
+          "Agios Grigorios Thavmatourgos",
+          "San Gregorio Taumaturgo"
+        ]
+      },
+      "source_url": "https://acatholiclife.blogspot.com/2016/11/st-gregory-wonder-work-thaumaturgus.html",
+      "notes": "discovered candidate: A Catholic Life: St. Gregory The Wonder Work (Thaumaturgus)",
+      "width": 1344,
+      "height": 2048,
+      "added_at": "2026-10-17T05:26:00.118103+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-11-17T11:26:25.850037+00:00",
+        "label": "4",
+        "sheet": "9c3b00353f",
+        "evidence": "chat 2026-11-17: all approved"
+      },
+      "provenance": {
+        "title": "A Catholic Life: St. Gregory The Wonder Work (Thaumaturgus)",
+        "license_unverified": true,
+        "source_url": "https://acatholiclife.blogspot.com/2016/11/st-gregory-wonder-work-thaumaturgus.html",
+        "file_page_url": "https://acatholiclife.blogspot.com/2016/11/st-gregory-wonder-work-thaumaturgus.html",
+        "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgunO5LWV8hbxd6iCmbwEovLqRCSQAs5qcgjXfIsnkbFnsj2KB7AAY4-7nZ-_Ul7HuDi8MHySegd_wm47OBSiKu7Jrp1DJHvf7nziE0WfYvE0Rsy5_tzEX1PUFef5Nya0ifvTc6YA/s2048/St.+Gregory+Thaumaturgus+%25282%2529.jpg",
+        "download_url_final": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgunO5LWV8hbxd6iCmbwEovLqRCSQAs5qcgjXfIsnkbFnsj2KB7AAY4-7nZ-_Ul7HuDi8MHySegd_wm47OBSiKu7Jrp1DJHvf7nziE0WfYvE0Rsy5_tzEX1PUFef5Nya0ifvTc6YA/s2048/St.+Gregory+Thaumaturgus+%25282%2529.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "Saint Gregory Thaumaturgus, Bishop of Neocaesarea"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.48,
+            "y": 0.47,
+            "w": 0.3,
+            "h": 0.28
+          },
+          {
+            "x": 0.36,
+            "y": 0.1,
+            "w": 0.24,
+            "h": 0.16
+          },
+          {
+            "x": 0.1,
+            "y": 0.33,
+            "w": 0.28,
+            "h": 0.25
+          }
+        ],
+        "note": "St John the Evangelist: face and scroll",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-11-17T11:29:54.538843+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-11-17-small.webp",
+    "source": "production/episodes/2026-11-17--st-gregory-thaumaturgus/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "b5faaf82e5386a597111310dc34766b61657777b2eb6098a6c1b0e0cbb3f97c9",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "36105846e0b91452cf741556d6e7a1687dd95bd1b7dc71a8538e5a4c7ed72c6e",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-11-17.webp",
+    "source": "production/episodes/2026-11-17--st-gregory-thaumaturgus/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "b5faaf82e5386a597111310dc34766b61657777b2eb6098a6c1b0e0cbb3f97c9",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "af2c9a33df9a4a2fdb29218392e94d0955c6470b1757e8f74605765231cdce7b",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
