@@ -3909,5 +3909,93 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-12.webp",
+    "source": "production/episodes/2026-12-12--st-valery-abbot-and-st-finian-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "20801a167ac5714c987f33d5b0fec75caeb2b35c47f44df18d0ab1bc86694f7d",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "0ea47f74fa03d8b03ec736a70bb9fdd057a9e33b299323a26cad6bb936a8ac1d",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-12-small.webp",
+    "source": "production/episodes/2026-12-12--st-valery-abbot-and-st-finian-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "20801a167ac5714c987f33d5b0fec75caeb2b35c47f44df18d0ab1bc86694f7d",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "d2d527fc045453829d1d127e54eb9a2c62cc84572334dc1210982842392ee11f",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-12.webp",
+    "source": "production/episodes/2026-12-12--st-valery-abbot-and-st-finian-bishop/02-images/st-finian-bishop/approved/acf9e58d7b--file-clonard-statue-st-finian-2007-08-26-jpg.jpg",
+    "sha256": "acf9e58d7beeff58c74a78865c393b36a48ada004168f2b806900d7e6e477134",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "a7679edded49735d95c76430c91cb407c1bd27a789442d37d8473e4da7e3291b",
+    "provenance": {
+      "id": "acf9e58d7beeff58c74a78865c393b36a48ada004168f2b806900d7e6e477134",
+      "file": "02-images/st-finian-bishop/approved/acf9e58d7b--file-clonard-statue-st-finian-2007-08-26-jpg.jpg",
+      "sha256": "acf9e58d7beeff58c74a78865c393b36a48ada004168f2b806900d7e6e477134",
+      "status": "approved",
+      "subject": {
+        "id": "st-finian-bishop",
+        "name": "ST FINIAN, Bishop"
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AClonard_Statue_St_Finian_2007_08_26.jpg",
+      "notes": "discovered candidate: File:Clonard Statue St Finian 2007 08 26.jpg",
+      "width": 2336,
+      "height": 3504,
+      "added_at": "2026-12-11T21:20:00.962881+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-11T22:23:23.162163+00:00",
+        "label": "1",
+        "sheet": "e5141cee5c",
+        "evidence": "Telegram DM 2026-12-12: 'yes, I approve your recommended images'"
+      },
+      "provenance": {
+        "title": "File:Clonard Statue St Finian 2007 08 26.jpg",
+        "artist": "Andreas F. Borchert",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "license_unverified": false,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AClonard_Statue_St_Finian_2007_08_26.jpg",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File%3AClonard_Statue_St_Finian_2007_08_26.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Clonard_Statue_St_Finian_2007_08_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "download_url_final": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Clonard_Statue_St_Finian_2007_08_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "provider": "wikimedia_commons",
+        "matched_term": "ST FINIAN, Bishop"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.35,
+            "y": 0.13,
+            "w": 0.3,
+            "h": 0.3
+          }
+        ],
+        "note": "Clonard statue: head and raised arms",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-11T22:23:56.872835+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-12-small.webp",
+    "source": "production/episodes/2026-12-12--st-valery-abbot-and-st-finian-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-12.webp",
+    "source": "production/episodes/2026-12-12--st-valery-abbot-and-st-finian-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
