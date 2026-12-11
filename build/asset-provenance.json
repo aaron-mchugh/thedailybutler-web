@@ -3804,5 +3804,110 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "af2c9a33df9a4a2fdb29218392e94d0955c6470b1757e8f74605765231cdce7b",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-11.webp",
+    "source": "production/episodes/2026-12-11--st-damasus-pope/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "a44144fb6d4dd8d11e8411a55e29b3973ace94a47d55115ddbf54071d67fd6c8",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "0a2b89ea596f30271d6c753dd9b2d9c64828d1fe0a3a90b81a503b656ead886c",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-11-small.webp",
+    "source": "production/episodes/2026-12-11--st-damasus-pope/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "a44144fb6d4dd8d11e8411a55e29b3973ace94a47d55115ddbf54071d67fd6c8",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "5fc81d92ebac3f9a027a874c1c4e923414782a26c2328a3e7c5171139673e1d3",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-11.webp",
+    "source": "production/episodes/2026-12-11--st-damasus-pope/02-images/approved/2b4077cf8c--saint-damasus-i-pope-saint-of-the-day-from-my-catholic-life.webp",
+    "sha256": "2b4077cf8cc7a0b1b2203c1c70919f33b89e19690f4fcc7f9f9a02b4466f44da",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "c2b1a20530c6693ef4247fd4408ea7a4d7a75324a91ece6792b80b62f61d9020",
+    "provenance": {
+      "id": "2b4077cf8cc7a0b1b2203c1c70919f33b89e19690f4fcc7f9f9a02b4466f44da",
+      "file": "02-images/approved/2b4077cf8c--saint-damasus-i-pope-saint-of-the-day-from-my-catholic-life.webp",
+      "sha256": "2b4077cf8cc7a0b1b2203c1c70919f33b89e19690f4fcc7f9f9a02b4466f44da",
+      "status": "approved",
+      "subject": {
+        "id": "st-damasus-pope",
+        "name": "ST DAMASUS, Pope",
+        "aliases": [
+          "Pope Damasus I",
+          "Pope Saint Damasus",
+          "Damasus I",
+          "Papa Damasus",
+          "San D\u00e1maso"
+        ]
+      },
+      "source_url": "https://mycatholic.life/saints/saints-of-the-liturgical-year/11-december-saint-damasus-i-pope-optional-memorial/",
+      "notes": "discovered candidate: Saint Damasus I, Pope \u2013 Saint of the Day from My Catholic Life!",
+      "width": 393,
+      "height": 745,
+      "added_at": "2026-12-11T00:08:05.744149+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-11T02:39:33.196854+00:00",
+        "label": "1",
+        "sheet": "e61e459825",
+        "evidence": "Telegram DM 2026-12-11 'all approved' (sheet e61e459825)"
+      },
+      "provenance": {
+        "title": "Saint Damasus I, Pope \u2013 Saint of the Day from My Catholic Life!",
+        "license_unverified": true,
+        "source_url": "https://mycatholic.life/saints/saints-of-the-liturgical-year/11-december-saint-damasus-i-pope-optional-memorial/",
+        "file_page_url": "https://mycatholic.life/saints/saints-of-the-liturgical-year/11-december-saint-damasus-i-pope-optional-memorial/",
+        "original_url": "https://mycatholic.life/wp-content/uploads/2019/07/Pope-St-Damasus-I.jpg",
+        "download_url_final": "https://mycatholic.life/wp-content/uploads/2019/07/Pope-St-Damasus-I.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST DAMASUS, Pope"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.38,
+            "y": 0.16,
+            "w": 0.18,
+            "h": 0.14
+          },
+          {
+            "x": 0.1,
+            "y": 0.08,
+            "w": 0.45,
+            "h": 0.14
+          },
+          {
+            "x": 0.15,
+            "y": 0.42,
+            "w": 0.7,
+            "h": 0.2
+          }
+        ],
+        "note": "Face of the red-capped pope-saint; lily in his raised hand; red cape and white alb",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-11T02:40:15.073972+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-11-small.webp",
+    "source": "production/episodes/2026-12-11--st-damasus-pope/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-11.webp",
+    "source": "production/episodes/2026-12-11--st-damasus-pope/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
