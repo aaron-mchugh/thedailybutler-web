@@ -3997,5 +3997,97 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-14.webp",
+    "source": "production/episodes/2026-12-14--st-nicasius-archbishop-and-his-companions-martyrs/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "fa90353b17b1a311093db0cb12496b9028d3ff16806b186d00ec1591f33fedda",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "9bd29ecd69c63281d2c3719335eb01f6f88b307e59af4c3ebcc60d37375f9d9d",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-14-small.webp",
+    "source": "production/episodes/2026-12-14--st-nicasius-archbishop-and-his-companions-martyrs/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "fa90353b17b1a311093db0cb12496b9028d3ff16806b186d00ec1591f33fedda",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "b0fc3fc5a94cd2ad91a149fab49c030c314b830e1f74187aa5599f49dcbd00fd",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-14.webp",
+    "source": "production/episodes/2026-12-14--st-nicasius-archbishop-and-his-companions-martyrs/02-images/approved/14c4dc13c7--all-saints-saint-nicasius-archbishop-and-his-companions-mart.jpg",
+    "sha256": "14c4dc13c7cf6484bfdd85ead9212dd14ca93a2a0bf6279c3106044a342f6845",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "57af4053e86d947be5a28c2821176dfb272e99bd65ddd4ec36a15a8e5d857b51",
+    "provenance": {
+      "id": "14c4dc13c7cf6484bfdd85ead9212dd14ca93a2a0bf6279c3106044a342f6845",
+      "file": "02-images/approved/14c4dc13c7--all-saints-saint-nicasius-archbishop-and-his-companions-mart.jpg",
+      "sha256": "14c4dc13c7cf6484bfdd85ead9212dd14ca93a2a0bf6279c3106044a342f6845",
+      "status": "approved",
+      "subject": {
+        "id": "st-nicasius-archbishop-and-his-companions-martyrs",
+        "name": "ST NICASIUS, Archbishop, and his Companions, Martyrs",
+        "aliases": [
+          "Saint Nicasius of Rheims",
+          "Nicaise de Reims",
+          "Nicasius of Reims",
+          "Sanctus Nicasius Remensis"
+        ]
+      },
+      "source_url": "https://saintscatholic.blogspot.com/2018/12/saint-nicasius-archbishop-and-his.html",
+      "notes": "discovered candidate: All Saints: \u26ea Saint Nicasius - Archbishop and his Companions Martyrs",
+      "width": 1074,
+      "height": 774,
+      "added_at": "2026-12-14T05:10:41.587854+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-14T05:18:02.041785+00:00",
+        "label": "1",
+        "sheet": "a7c81278a9",
+        "evidence": "telegram 2026-12-14 'approved' (recommended set 1,2,4,5,6,8,9,10)"
+      },
+      "provenance": {
+        "title": "All Saints: \u26ea Saint Nicasius - Archbishop and his Companions Martyrs",
+        "license_unverified": true,
+        "source_url": "https://saintscatholic.blogspot.com/2018/12/saint-nicasius-archbishop-and-his.html",
+        "file_page_url": "https://saintscatholic.blogspot.com/2018/12/saint-nicasius-archbishop-and-his.html",
+        "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5mIebIn74rYOIreH9DAg9pCwRoLIHB_nDnYwU8qw0HMmKj0DhHdJ6HdtxumEPWTHYxaHw3X0LRRAbWK9RJSWSUnR117iiE2VCmAgk7oFZn6TovBxDvWuA0Agb2MNPDDoy0AZ7G2PZgzvZ/s1600/Untitled.jpg",
+        "download_url_final": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5mIebIn74rYOIreH9DAg9pCwRoLIHB_nDnYwU8qw0HMmKj0DhHdJ6HdtxumEPWTHYxaHw3X0LRRAbWK9RJSWSUnR117iiE2VCmAgk7oFZn6TovBxDvWuA0Agb2MNPDDoy0AZ7G2PZgzvZ/s1600/Untitled.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST NICASIUS, Archbishop, and his Companions, Martyrs"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.43,
+            "y": 0.35,
+            "w": 0.2,
+            "h": 0.3
+          }
+        ],
+        "note": "haloed bishop at the centre, struck down by soldiers",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-14T05:18:31.178651+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-14-small.webp",
+    "source": "production/episodes/2026-12-14--st-nicasius-archbishop-and-his-companions-martyrs/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-14.webp",
+    "source": "production/episodes/2026-12-14--st-nicasius-archbishop-and-his-companions-martyrs/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
