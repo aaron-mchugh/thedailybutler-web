@@ -4192,5 +4192,103 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-16.webp",
+    "source": "production/episodes/2026-12-16--st-eusebius-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "2ad9132ad80393d321f830ac3232e071c6a446049f80c0d036c23c4ef4c60497",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "bc14ca4845fff92950bb29c3aae3ad15bf789f16466d24d881891abab2119ca8",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-16-small.webp",
+    "source": "production/episodes/2026-12-16--st-eusebius-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "2ad9132ad80393d321f830ac3232e071c6a446049f80c0d036c23c4ef4c60497",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "af3c891fd2cd287eef397f23dc627281408e64bb96658b2b2430c8c4b6ef88c4",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-16.webp",
+    "source": "production/episodes/2026-12-16--st-eusebius-bishop/02-images/approved/1911a0d745--saint-eusebius-of-vercelli-newman-connection.jpg",
+    "sha256": "1911a0d745a41848bdef6e71ae1ac80b49f19ae506fe8178d5551b8cc422a24e",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "b9b8b67861ba5c758853b3aae423c544e72bf22a26e5247a9d11645bd5f2ce2c",
+    "provenance": {
+      "id": "1911a0d745a41848bdef6e71ae1ac80b49f19ae506fe8178d5551b8cc422a24e",
+      "file": "02-images/approved/1911a0d745--saint-eusebius-of-vercelli-newman-connection.jpg",
+      "sha256": "1911a0d745a41848bdef6e71ae1ac80b49f19ae506fe8178d5551b8cc422a24e",
+      "status": "approved",
+      "subject": {
+        "id": "st-eusebius-bishop",
+        "name": "ST EUSEBIUS, Bishop",
+        "aliases": [
+          "Saint Eusebius of Vercelli",
+          "Eusebius of Vercelli",
+          "Sant'Eusebio di Vercelli",
+          "Sanctus Eusebius Vercellensis"
+        ]
+      },
+      "source_url": "https://connection.newmanministry.com/saint/saint-eusebius-of-vercelli/",
+      "notes": "discovered candidate: Saint Eusebius of Vercelli - Newman Connection",
+      "width": 1200,
+      "height": 1476,
+      "added_at": "2026-12-15T09:58:35.775497+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-15T11:18:29.306915+00:00",
+        "label": "1",
+        "sheet": "3e56a4fa11",
+        "evidence": "telegram 2026-12-15 'approved' (1,2,3,4,7,8,9,10 on sheet 3e56a4fa11)"
+      },
+      "provenance": {
+        "title": "Saint Eusebius of Vercelli - Newman Connection",
+        "license_unverified": true,
+        "source_url": "https://connection.newmanministry.com/saint/saint-eusebius-of-vercelli/",
+        "file_page_url": "https://connection.newmanministry.com/saint/saint-eusebius-of-vercelli/",
+        "original_url": "https://connection.newmanministry.com/wp-content/uploads/2024/10/0f4603f8-9965-434c-a212-4b58463b8291-1200x1476.jpg",
+        "download_url_final": "https://connection.newmanministry.com/wp-content/uploads/2024/10/0f4603f8-9965-434c-a212-4b58463b8291-1200x1476.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST EUSEBIUS, Bishop"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.3,
+            "y": 0.28,
+            "w": 0.4,
+            "h": 0.3
+          },
+          {
+            "x": 0.25,
+            "y": 0.0,
+            "w": 0.45,
+            "h": 0.3
+          }
+        ],
+        "note": "bishop's face; mitre",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-15T11:18:50.569270+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-16-small.webp",
+    "source": "production/episodes/2026-12-16--st-eusebius-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-16.webp",
+    "source": "production/episodes/2026-12-16--st-eusebius-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
