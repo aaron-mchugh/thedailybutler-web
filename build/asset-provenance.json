@@ -4089,5 +4089,108 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-15.webp",
+    "source": "production/episodes/2026-12-15--st-mesmin/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "03d7d1a2f4f42bf4d594dde745f9dfc93aaaf04f61ffebf9b3ab53a29cb13bbf",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "a01aad6c53aaae0b6a549046e457753532ae5c8951e31955117f042b70c0f951",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-15-small.webp",
+    "source": "production/episodes/2026-12-15--st-mesmin/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "03d7d1a2f4f42bf4d594dde745f9dfc93aaaf04f61ffebf9b3ab53a29cb13bbf",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "0a231175527e78bde2043be97dedbe0a272da38dc84db3169791a4d4bddcbdf1",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-15.webp",
+    "source": "production/episodes/2026-12-15--st-mesmin/02-images/approved/02b9054dfb--mesmin-wikipedia.jpg",
+    "sha256": "02b9054dfb3f3d08edce043bb229af06aa948fc163c58ccbea3518febf12c710",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "b0927f3e7395dba143b76562e2a08ca537b89b6260eee481d09f2b2d8e3d3704",
+    "provenance": {
+      "id": "02b9054dfb3f3d08edce043bb229af06aa948fc163c58ccbea3518febf12c710",
+      "file": "02-images/approved/02b9054dfb--mesmin-wikipedia.jpg",
+      "sha256": "02b9054dfb3f3d08edce043bb229af06aa948fc163c58ccbea3518febf12c710",
+      "status": "approved",
+      "subject": {
+        "id": "st-mesmin",
+        "name": "ST MESMIN",
+        "aliases": [
+          "Saint Mesmin of Micy",
+          "Maximin of Micy",
+          "Saint Mesmin abbot Micy",
+          "Saint Mesmin Orleans"
+        ]
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASaint_Mesmin_%28vitrail_de_l%27%C3%A9glise_Saint-Mesmin%29.jpg",
+      "notes": "discovered candidate: Mesmin - Wikipedia",
+      "width": 2723,
+      "height": 4904,
+      "added_at": "2026-12-15T08:15:03.111316+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-15T08:30:28.649894+00:00",
+        "label": "1",
+        "sheet": "b94657f338",
+        "evidence": "telegram 2026-12-15 'ok approved' (all six on sheet b94657f338)"
+      },
+      "provenance": {
+        "title": "Mesmin - Wikipedia",
+        "artist": "Candrivet",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "license_unverified": false,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASaint_Mesmin_%28vitrail_de_l%27%C3%A9glise_Saint-Mesmin%29.jpg",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File%3ASaint_Mesmin_%28vitrail_de_l%27%C3%A9glise_Saint-Mesmin%29.jpg",
+        "found_on_url": "https://en.wikipedia.org/wiki/Mesmin",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Saint_Mesmin_%28vitrail_de_l%27%C3%A9glise_Saint-Mesmin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "located_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Saint_Mesmin_%28vitrail_de_l%27%C3%A9glise_Saint-Mesmin%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "download_url_final": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Saint_Mesmin_%28vitrail_de_l%27%C3%A9glise_Saint-Mesmin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST MESMIN"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.34,
+            "y": 0.1,
+            "w": 0.32,
+            "h": 0.2
+          },
+          {
+            "x": 0.2,
+            "y": 0.55,
+            "w": 0.55,
+            "h": 0.3
+          }
+        ],
+        "note": "St Mesmin's face, halo, mitre and crozier head; the dragon beneath",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-15T08:30:55.581521+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-15-small.webp",
+    "source": "production/episodes/2026-12-15--st-mesmin/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-15.webp",
+    "source": "production/episodes/2026-12-15--st-mesmin/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
