@@ -4290,5 +4290,102 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-17.webp",
+    "source": "production/episodes/2026-12-17--st-olympias-widow/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "b05ac23642e33392ed149ed5dacfcecf5a1d2d8a039c278d4af72bbbd26b8301",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "a88e17bdbac62e5200a90fac0d97f5f3e05c1270de7f144401cf66e9e29f2ad4",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-17-small.webp",
+    "source": "production/episodes/2026-12-17--st-olympias-widow/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "b05ac23642e33392ed149ed5dacfcecf5a1d2d8a039c278d4af72bbbd26b8301",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "9a48465e54db474c8458db00e66a7f438adfb342825f11c2cf441d92f3ee71a5",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-17.webp",
+    "source": "production/episodes/2026-12-17--st-olympias-widow/02-images/approved/f043fbc971--all-saints-saint-olympias-of-constantinople-deaconess.jpg",
+    "sha256": "f043fbc971197166698c0a2127d0756420f95673570b4c48ad59f2eb9f72f80d",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "5866067f7ecf86cf3db574d2df8202cb2b98cb3f3acdd03aa9ee72b984d46940",
+    "provenance": {
+      "id": "f043fbc971197166698c0a2127d0756420f95673570b4c48ad59f2eb9f72f80d",
+      "file": "02-images/approved/f043fbc971--all-saints-saint-olympias-of-constantinople-deaconess.jpg",
+      "sha256": "f043fbc971197166698c0a2127d0756420f95673570b4c48ad59f2eb9f72f80d",
+      "status": "approved",
+      "subject": {
+        "id": "st-olympias-widow",
+        "name": "ST OLYMPIAS, Widow",
+        "aliases": [
+          "Saint Olympias of Constantinople",
+          "Olympias deaconess",
+          "Saint Olympias widow"
+        ]
+      },
+      "source_url": "https://saintscatholic.blogspot.com/2018/12/saint-olympias-of-constantinople.html",
+      "notes": "discovered candidate: All Saints: \u26ea Saint Olympias of Constantinople - Deaconess",
+      "width": 1059,
+      "height": 759,
+      "added_at": "2026-12-15T21:03:19.838645+00:00",
+      "review": {
+        "reviewer": "agent (Aaron's instruction 2026-12-15, telegram: proceed where 5+ suitable images)",
+        "notes": "",
+        "reviewed_at": "2026-12-15T21:06:22.768581+00:00",
+        "label": "1",
+        "sheet": "5c32c6aaed",
+        "evidence": "Aaron telegram 2026-12-15: 'for days where you have at least 5 images continue on and create the episode along with choosing the best thumbnail'"
+      },
+      "provenance": {
+        "title": "All Saints: \u26ea Saint Olympias of Constantinople - Deaconess",
+        "license_unverified": true,
+        "source_url": "https://saintscatholic.blogspot.com/2018/12/saint-olympias-of-constantinople.html",
+        "file_page_url": "https://saintscatholic.blogspot.com/2018/12/saint-olympias-of-constantinople.html",
+        "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguN94ebTBkKkaP0Khvlr8sgIi3Lvd6ok-ajhb2UdbGWg95CglolaSQmqj7h7582IawlgdoR41qyhRMJhBcdS6nUvAYuNV4DA1yy19sSHhwXkubBFttIZUn2TejRxEXjZf-kQgaMKqkxvoB/s1600/Untitled.jpg",
+        "download_url_final": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguN94ebTBkKkaP0Khvlr8sgIi3Lvd6ok-ajhb2UdbGWg95CglolaSQmqj7h7582IawlgdoR41qyhRMJhBcdS6nUvAYuNV4DA1yy19sSHhwXkubBFttIZUn2TejRxEXjZf-kQgaMKqkxvoB/s1600/Untitled.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST OLYMPIAS, Widow"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.38,
+            "y": 0.07,
+            "w": 0.12,
+            "h": 0.2
+          },
+          {
+            "x": 0.32,
+            "y": 0.07,
+            "w": 0.25,
+            "h": 0.78
+          }
+        ],
+        "note": "Olympias's face and veil; her standing figure",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-15T21:07:14.593774+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-17-small.webp",
+    "source": "production/episodes/2026-12-17--st-olympias-widow/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-17.webp",
+    "source": "production/episodes/2026-12-17--st-olympias-widow/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
