@@ -4486,5 +4486,102 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-19.webp",
+    "source": "production/episodes/2026-12-19--st-nemesion-martyr/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "493925debc9ec6ea32996d14be6fa65df43b31c5e442b33fb97d370bc3a590e8",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "331da3b50784a7a9e7fd9cedabd78d9e76e80b94f02d9463fe1d4ef1098e4071",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-19-small.webp",
+    "source": "production/episodes/2026-12-19--st-nemesion-martyr/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "493925debc9ec6ea32996d14be6fa65df43b31c5e442b33fb97d370bc3a590e8",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "aa63e24274582b7be4e31c03b77ffdc29d51575fd88c33e7436bd391a02612a1",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-19.webp",
+    "source": "production/episodes/2026-12-19--st-nemesion-martyr/02-images/approved/d9088f8c4f--december-19-2024-st-nemesion-martyr-the-bellarmine-forum.webp",
+    "sha256": "d9088f8c4f538c8c0fef33620d2c868b8250f69e30160f3d8228ebc359d180da",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "e05b94dca6b0f95e3d9a8847914e0273a974700cc049bd1bf7297ee2f77ac055",
+    "provenance": {
+      "id": "d9088f8c4f538c8c0fef33620d2c868b8250f69e30160f3d8228ebc359d180da",
+      "file": "02-images/approved/d9088f8c4f--december-19-2024-st-nemesion-martyr-the-bellarmine-forum.webp",
+      "sha256": "d9088f8c4f538c8c0fef33620d2c868b8250f69e30160f3d8228ebc359d180da",
+      "status": "approved",
+      "subject": {
+        "id": "st-nemesion-martyr",
+        "name": "ST NEMESION, Martyr",
+        "aliases": [
+          "Saint Nemesion of Alexandria",
+          "Nemesion martyr Alexandria",
+          "Saint Nemesion martyr"
+        ]
+      },
+      "source_url": "https://bellarmineforum.org/december-19-2024-st-nemesion-martyr/",
+      "notes": "discovered candidate: DECEMBER 19, 2024 - ST. NEMESION, MARTYR. - The Bellarmine Forum",
+      "width": 1200,
+      "height": 800,
+      "added_at": "2026-12-15T21:04:27.698675+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-16T21:26:38.247394+00:00",
+        "label": "2",
+        "sheet": "ac9433ef41",
+        "evidence": "Aaron telegram 2026-12-15 'st nemesion - 2,5,6 approved use ai for additional'"
+      },
+      "provenance": {
+        "title": "DECEMBER 19, 2024 - ST. NEMESION, MARTYR. - The Bellarmine Forum",
+        "license_unverified": true,
+        "source_url": "https://bellarmineforum.org/december-19-2024-st-nemesion-martyr/",
+        "file_page_url": "https://bellarmineforum.org/december-19-2024-st-nemesion-martyr/",
+        "original_url": "https://i0.wp.com/bellarmineforum.org/wp-content/uploads/2023/12/bf-saints-12-19-blog.jpg?ssl=1",
+        "download_url_final": "https://i0.wp.com/bellarmineforum.org/wp-content/uploads/2023/12/bf-saints-12-19-blog.jpg?ssl=1",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST NEMESION, Martyr"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.4,
+            "y": 0.03,
+            "w": 0.2,
+            "h": 0.45
+          },
+          {
+            "x": 0.35,
+            "y": 0.35,
+            "w": 0.3,
+            "h": 0.55
+          }
+        ],
+        "note": "central youth at the stake, halo and face; body and fire",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-17T03:29:55.179156+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-19-small.webp",
+    "source": "production/episodes/2026-12-19--st-nemesion-martyr/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-19.webp",
+    "source": "production/episodes/2026-12-19--st-nemesion-martyr/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
