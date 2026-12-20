@@ -4488,6 +4488,97 @@
     "provenance": "Existing channel artwork; resized and encoded for the website."
   },
   {
+    "asset": "episode-2026-12-18.webp",
+    "source": "production/episodes/2026-12-18--st-gatian-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "e5d878d78911de49396d003c9c9e511b89399ce379ab27d40637cb4b9abd7beb",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "925703b993566c66c1727c36a4eaf9d273b8ddcec9577b52c45b097da7302d97",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-18-small.webp",
+    "source": "production/episodes/2026-12-18--st-gatian-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "e5d878d78911de49396d003c9c9e511b89399ce379ab27d40637cb4b9abd7beb",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "b896746d57a2ea7240bdbee5fafbd7aff9e45ddc101c1cd1690c5f9c844e0a5b",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-18.webp",
+    "source": "production/episodes/2026-12-18--st-gatian-bishop/02-images/approved/035bf8c958--saint-gatien-daily-compass.jpg",
+    "sha256": "035bf8c9587ec32426a7879cd2582cebb05900eeaeccf712947aec7d00cca958",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "68ca270c621111c5bf5e95b7aa0adb48b18dd84f7742acbc73f8ec4c19e025c5",
+    "provenance": {
+      "id": "035bf8c9587ec32426a7879cd2582cebb05900eeaeccf712947aec7d00cca958",
+      "file": "02-images/approved/035bf8c958--saint-gatien-daily-compass.jpg",
+      "sha256": "035bf8c9587ec32426a7879cd2582cebb05900eeaeccf712947aec7d00cca958",
+      "status": "approved",
+      "subject": {
+        "id": "st-gatian-bishop",
+        "name": "ST GATIAN, Bishop",
+        "aliases": [
+          "Saint Gatien of Tours",
+          "Gatianus of Tours",
+          "Saint Gatian first bishop of Tours"
+        ]
+      },
+      "source_url": "https://newdailycompass.com/en/saint-gatien",
+      "notes": "discovered candidate: Saint Gatien - Daily Compass",
+      "width": 690,
+      "height": 504,
+      "added_at": "2026-12-15T21:03:31.680144+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-16T21:26:37.539411+00:00",
+        "label": "1",
+        "sheet": "ca3866a32a",
+        "evidence": "Aaron telegram 2026-12-15 'st gatian - 1,2,3,4,5 approved'"
+      },
+      "provenance": {
+        "title": "Saint Gatien - Daily Compass",
+        "license_unverified": true,
+        "source_url": "https://newdailycompass.com/en/saint-gatien",
+        "file_page_url": "https://newdailycompass.com/en/saint-gatien",
+        "original_url": "https://newdailycompass.com/storage/imgs/san-graziano1-large-large-large.jpg",
+        "download_url_final": "https://newdailycompass.com/storage/imgs/san-graziano1-large-large-large.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST GATIAN, Bishop"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.25,
+            "y": 0.03,
+            "w": 0.55,
+            "h": 0.6
+          }
+        ],
+        "note": "face, mitre, blessing hand",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-20T20:47:45.500006+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-18-small.webp",
+    "source": "production/episodes/2026-12-18--st-gatian-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-18.webp",
+    "source": "production/episodes/2026-12-18--st-gatian-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
     "asset": "episode-2026-12-19.webp",
     "source": "production/episodes/2026-12-19--st-nemesion-martyr/05-thumbnail/final/thumbnail_yt.png",
     "sha256": "493925debc9ec6ea32996d14be6fa65df43b31c5e442b33fb97d370bc3a590e8",
