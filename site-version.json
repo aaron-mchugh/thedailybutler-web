@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_sha256": "7799362050b69b6f39d6b3fba462c0e8f5473b0e6db7bc4985666aa224aec531",
+  "content_sha256": "8c58ffeeedebdd1683d378791b3f044da301b3c9d180cb284a6e563596a08f09",
   "episode_dates": [
     "2026-08-31",
     "2026-09-01",
@@ -69,7 +69,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
-  "app_content_version": "aa9a43ead4e94f91ab53257259ea2eb9d8443ba02d3e766b8cefc742ef266309"
+  "app_content_version": "ba383157346f10917cfb66a755d3067aa439b8a83e0036089350f4223396fc76"
 }

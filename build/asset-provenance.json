@@ -4674,5 +4674,97 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-20.webp",
+    "source": "production/episodes/2026-12-20--st-philogonius-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "afacb8b9474c59e25732537feaa0adda11d2095feac4899bf692de7cb48034dc",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "78560e73fe8c31cd95057611cac0076504d4de287fa5070166b559b8c1a34ca4",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-20-small.webp",
+    "source": "production/episodes/2026-12-20--st-philogonius-bishop/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "afacb8b9474c59e25732537feaa0adda11d2095feac4899bf692de7cb48034dc",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "1a9aa3c4333344d91908f19263fd81d7fa57002124be9e95230a366f1e70dfdb",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-20.webp",
+    "source": "production/episodes/2026-12-20--st-philogonius-bishop/02-images/approved/033b060d69--file-menologion-of-basil-ii-philogonius-bishop-jpg.jpg",
+    "sha256": "033b060d69e0b4e31cf6263ad4eb7671b8e7cc78555f1a04ef91978cef6d51f3",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "11dc586c7c1ab9daa247468cd16633a497a1c9d6545a49d98836cdaeea4a6734",
+    "provenance": {
+      "id": "033b060d69e0b4e31cf6263ad4eb7671b8e7cc78555f1a04ef91978cef6d51f3",
+      "file": "02-images/approved/033b060d69--file-menologion-of-basil-ii-philogonius-bishop-jpg.jpg",
+      "sha256": "033b060d69e0b4e31cf6263ad4eb7671b8e7cc78555f1a04ef91978cef6d51f3",
+      "status": "approved",
+      "subject": {
+        "id": "st-philogonius-bishop",
+        "name": "ST PHILOGONIUS, Bishop",
+        "aliases": [
+          "Philogonius of Antioch",
+          "Saint Philogonius",
+          "Filogonio"
+        ]
+      },
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMenologion_of_Basil_II_-_Philogonius_bishop.jpg",
+      "notes": "discovered candidate: File:Menologion of Basil II - Philogonius bishop.jpg",
+      "width": 729,
+      "height": 500,
+      "added_at": "2026-12-10T22:12:13.785914+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-20T20:35:38.369795+00:00",
+        "label": "5",
+        "sheet": "ad6b0147fd",
+        "evidence": "Aaron chat 2026-12-20: 'ok go ahead' on the sheet picks I proposed (all pending tiles on the sheet)"
+      },
+      "provenance": {
+        "title": "File:Menologion of Basil II - Philogonius bishop.jpg",
+        "artist": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators [1] : Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor ( Online on Vatican site )",
+        "license": "Public domain",
+        "license_unverified": false,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMenologion_of_Basil_II_-_Philogonius_bishop.jpg",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File%3AMenologion_of_Basil_II_-_Philogonius_bishop.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Menologion_of_Basil_II_-_Philogonius_bishop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "download_url_final": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Menologion_of_Basil_II_-_Philogonius_bishop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "provider": "wikimedia_commons",
+        "matched_term": "Philogonius of Antioch"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.36,
+            "y": 0.25,
+            "w": 0.28,
+            "h": 0.55
+          }
+        ],
+        "note": "bishop with halo and book",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-20T20:47:49.723147+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-20-small.webp",
+    "source": "production/episodes/2026-12-20--st-philogonius-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-20.webp",
+    "source": "production/episodes/2026-12-20--st-philogonius-bishop/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
