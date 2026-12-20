@@ -3999,6 +3999,105 @@
     "provenance": "Existing channel artwork; resized and encoded for the website."
   },
   {
+    "asset": "episode-2026-12-13.webp",
+    "source": "production/episodes/2026-12-13--st-lucy-virgin-martyr/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "016a5467f729e9e3ddf8ad1421384799fadeca8689e564fc76adbffdd709cb8c",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "9ec00200ca821818f145cebe0ad2ac8f6ff95aa067e3ca36514763eb5e29141b",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-13-small.webp",
+    "source": "production/episodes/2026-12-13--st-lucy-virgin-martyr/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "016a5467f729e9e3ddf8ad1421384799fadeca8689e564fc76adbffdd709cb8c",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "c3435d761f9e8cc16d00ae86e57f7c14471991753bb0004027d69ed44d346d33",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-13.webp",
+    "source": "production/episodes/2026-12-13--st-lucy-virgin-martyr/02-images/approved/2b71a083f2--saint-lucy-of-syracuse-virgin-and-martyr-my-catholic-life.webp",
+    "sha256": "2b71a083f299dfc15bf851d4fd49d35860419859d85f4ccf47c5ca9d04686cbb",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "d6f7c8b73465a46726e55f08d588b8c2e1c1b8eeee5df284384bc4a4779e8822",
+    "provenance": {
+      "id": "2b71a083f299dfc15bf851d4fd49d35860419859d85f4ccf47c5ca9d04686cbb",
+      "file": "02-images/approved/2b71a083f2--saint-lucy-of-syracuse-virgin-and-martyr-my-catholic-life.webp",
+      "sha256": "2b71a083f299dfc15bf851d4fd49d35860419859d85f4ccf47c5ca9d04686cbb",
+      "status": "approved",
+      "subject": {
+        "id": "st-lucy-virgin-martyr",
+        "name": "ST LUCY, Virgin, Martyr",
+        "aliases": [
+          "Saint Lucy of Syracuse",
+          "Santa Lucia",
+          "Lucia di Siracusa",
+          "Saint Lucy martyr with eyes on a dish",
+          "Martyrdom of Saint Lucy"
+        ]
+      },
+      "source_url": "https://mycatholic.life/saints/saints-of-the-liturgical-year/13-december-saint-lucy-of-syracuse-virgin-and-martyr-memorial/",
+      "notes": "discovered candidate: Saint Lucy of Syracuse, Virgin and Martyr \u2013 My Catholic Life!",
+      "width": 540,
+      "height": 720,
+      "added_at": "2026-12-19T09:30:07.750470+00:00",
+      "review": {
+        "reviewer": "agent (Aaron's instruction 2026-12-15, telegram: proceed where 5+ suitable images)",
+        "notes": "",
+        "reviewed_at": "2026-12-19T09:31:24.211362+00:00",
+        "label": "1",
+        "sheet": "08a21344fc",
+        "evidence": "Aaron telegram 2026-12-15: 'for days where you have at least 5 images continue on and create the episode along with choosing the best thumbnail'"
+      },
+      "provenance": {
+        "title": "Saint Lucy of Syracuse, Virgin and Martyr \u2013 My Catholic Life!",
+        "license_unverified": true,
+        "source_url": "https://mycatholic.life/saints/saints-of-the-liturgical-year/13-december-saint-lucy-of-syracuse-virgin-and-martyr-memorial/",
+        "file_page_url": "https://mycatholic.life/saints/saints-of-the-liturgical-year/13-december-saint-lucy-of-syracuse-virgin-and-martyr-memorial/",
+        "original_url": "https://mycatholic.life/wp-content/uploads/2019/11/540px-Francesco_del_Cossa_-_Saint_Lucy.jpg",
+        "download_url_final": "https://mycatholic.life/wp-content/uploads/2019/11/540px-Francesco_del_Cossa_-_Saint_Lucy.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST LUCY, Virgin, Martyr"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.4,
+            "y": 0.15,
+            "w": 0.22,
+            "h": 0.22
+          },
+          {
+            "x": 0.8,
+            "y": 0.45,
+            "w": 0.2,
+            "h": 0.15
+          }
+        ],
+        "note": "Lucy's face; the eyes on a dish in her hand",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-20T01:11:47.956874+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-13-small.webp",
+    "source": "production/episodes/2026-12-13--st-lucy-virgin-martyr/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-13.webp",
+    "source": "production/episodes/2026-12-13--st-lucy-virgin-martyr/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
     "asset": "episode-2026-12-14.webp",
     "source": "production/episodes/2026-12-14--st-nicasius-archbishop-and-his-companions-martyrs/05-thumbnail/final/thumbnail_yt.png",
     "sha256": "fa90353b17b1a311093db0cb12496b9028d3ff16806b186d00ec1591f33fedda",
