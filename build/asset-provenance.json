@@ -4766,5 +4766,102 @@
     "encoder": "pillow-11.3.0:webp:960:quality86:method6",
     "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
     "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-22.webp",
+    "source": "production/episodes/2026-12-22--st-ischyrion-martyr/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "0773cfa9a096bb9aeff083f76d71226a6ab608c1757b2faba6ac3a6a0494af59",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "cb2acba2fc469159a7ba012efdd3a301f9acc640305e285562a3a210618124c1",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "episode-2026-12-22-small.webp",
+    "source": "production/episodes/2026-12-22--st-ischyrion-martyr/05-thumbnail/final/thumbnail_yt.png",
+    "sha256": "0773cfa9a096bb9aeff083f76d71226a6ab608c1757b2faba6ac3a6a0494af59",
+    "encoder": "pillow-11.3.0:webp:480:quality86:method6",
+    "output_sha256": "fede01e5e1feb6182d6678eed191a1be492b33dd685899070aea14f6162815fa",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "art-2026-12-22.webp",
+    "source": "production/episodes/2026-12-22--st-ischyrion-martyr/02-images/approved/28b2505872--st-ischyrion-the-station-of-the-cross.webp",
+    "sha256": "28b25058720a0d42960a230bfb9cc33ffaeb4bc1788dca07945579a472aa21ff",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "1e540ff7af048ed845d438af731d678cc5bede863eaa2644ff923f552534daa6",
+    "provenance": {
+      "id": "28b25058720a0d42960a230bfb9cc33ffaeb4bc1788dca07945579a472aa21ff",
+      "file": "02-images/approved/28b2505872--st-ischyrion-the-station-of-the-cross.webp",
+      "sha256": "28b25058720a0d42960a230bfb9cc33ffaeb4bc1788dca07945579a472aa21ff",
+      "status": "approved",
+      "subject": {
+        "id": "st-ischyrion-martyr",
+        "name": "ST ISCHYRION, Martyr",
+        "aliases": [
+          "Saint Ischyrion martyr",
+          "Ischyrion of Alexandria",
+          "Saint Ischyrion Egypt"
+        ]
+      },
+      "source_url": "https://thestationofthecross.com/saintsandseasons/st-ischyrion/",
+      "notes": "discovered candidate: St. Ischyrion - The Station of the Cross",
+      "width": 1324,
+      "height": 951,
+      "added_at": "2026-12-15T21:05:19.748795+00:00",
+      "review": {
+        "reviewer": "Aaron",
+        "notes": "",
+        "reviewed_at": "2026-12-20T20:35:39.420211+00:00",
+        "label": "8",
+        "sheet": "c06b058ce6",
+        "evidence": "Aaron chat 2026-12-20: 'ok go ahead' on the sheet picks I proposed (all pending tiles on the sheet)"
+      },
+      "provenance": {
+        "title": "St. Ischyrion - The Station of the Cross",
+        "license_unverified": true,
+        "source_url": "https://thestationofthecross.com/saintsandseasons/st-ischyrion/",
+        "file_page_url": "https://thestationofthecross.com/saintsandseasons/st-ischyrion/",
+        "original_url": "https://thestationofthecross.com/wp-content/uploads/station-of-the-cross-saints-and-seasons-saint-ischyrion.jpg",
+        "download_url_final": "https://thestationofthecross.com/wp-content/uploads/station-of-the-cross-saints-and-seasons-saint-ischyrion.jpg",
+        "provider": "searxng",
+        "engine": "google cse images",
+        "matched_term": "ST ISCHYRION, Martyr"
+      },
+      "focal": {
+        "boxes": [
+          {
+            "x": 0.55,
+            "y": 0.3,
+            "w": 0.3,
+            "h": 0.55
+          },
+          {
+            "x": 0.2,
+            "y": 0.08,
+            "w": 0.32,
+            "h": 0.7
+          }
+        ],
+        "note": "kneeling martyr; soldier second",
+        "set_by": "agent (standing authority 2026-10-12)",
+        "set_at": "2026-12-20T20:48:08.181358+00:00"
+      }
+    }
+  },
+  {
+    "asset": "podcast-2026-12-22-small.webp",
+    "source": "production/episodes/2026-12-22--st-ischyrion-martyr/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:320:quality86:method6",
+    "output_sha256": "1e5171e7fcc507cea78418e339ac39628f536ba2aed53475f9b90d96c589b1ea",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
+  },
+  {
+    "asset": "podcast-2026-12-22.webp",
+    "source": "production/episodes/2026-12-22--st-ischyrion-martyr/05-thumbnail/podcast-final/episode-art.png",
+    "sha256": "d236b0daf0af94364b3c24c69e56b40cb7bb01547017abf65de57e48ff9c5e28",
+    "encoder": "pillow-11.3.0:webp:960:quality86:method6",
+    "output_sha256": "6b85204238c1d26e00d23fd1f9b11687577242997ad72e0cc1ef5d0e88832519",
+    "provenance": "Existing channel artwork; resized and encoded for the website."
   }
 ]
